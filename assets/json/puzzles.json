@@ -1,0 +1,730 @@
+{
+  "version": 1,
+  "puzzles": [
+    {
+      "id": "p001",
+      "emojis": ["🍕","🚗"],
+      "answer": "Pizza kuryesi",
+      "answerSynonyms": ["pizza kurye","pizza dağıtım","pizza teslimat"],
+      "category": "orta",
+      "expectedType": "meslek",
+      "hint": "İki kelime: p... k..."
+    },
+    {
+      "id": "p002",
+      "emojis": ["👑","🦁"],
+      "answer": "Aslan Kral",
+      "answerSynonyms": ["aslan kral film","lion king"],
+      "category": "kolay",
+      "expectedType": "film",
+      "hint": "Disney klasiği"
+    },
+    {
+      "id": "p003",
+      "emojis": ["🐍","⚡"],
+      "answer": "Harry Potter",
+      "answerSynonyms": ["harry potter film","hp"],
+      "category": "orta",
+      "expectedType": "film",
+      "hint": "Alında şimşek izi"
+    },
+    {
+      "id": "p004",
+      "emojis": ["🕷️","🕸️","🧑🏻‍🦰"],
+      "answer": "Örümcek Adam",
+      "answerSynonyms": ["spiderman","örümcek-adam"],
+      "category": "kolay",
+      "expectedType": "kahraman",
+      "hint": "Marvel kahramanı"
+    },
+    {
+      "id": "p005",
+      "emojis": ["🚑","⏱️"],
+      "answer": "Acil servis",
+      "answerSynonyms": ["acil","acil servis bölümü","emergency"],
+      "category": "kolay",
+      "expectedType": "yer",
+      "hint": "Hastanenin hızlı müdahalesi"
+    },
+    {
+      "id": "p006",
+      "emojis": ["🍔","🍟","🥤"],
+      "answer": "Fast food",
+      "answerSynonyms": ["hızlı yemek","hazır yemek","burger menü"],
+      "category": "kolay",
+      "expectedType": "yemek",
+      "hint": "Üçlü klasik menü"
+    },
+    {
+      "id": "p007",
+      "emojis": ["🎓","📚"],
+      "answer": "Üniversite öğrencisi",
+      "answerSynonyms": ["öğrenci","üniversite"],
+      "category": "kolay",
+      "expectedType": "kişi",
+      "hint": "Kep + kitap"
+    },
+    {
+      "id": "p008",
+      "emojis": ["🏖️","🌞","🕶️"],
+      "answer": "Yaz tatili",
+      "answerSynonyms": ["plaj tatili","deniz tatili","yaz"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Sıcak ve güneşli"
+    },
+    {
+      "id": "p009",
+      "emojis": ["⚽","🇹🇷"],
+      "answer": "Türkiye milli takımı",
+      "answerSynonyms": ["milli takım","a milli futbol takımı","ay-yıldızlılar"],
+      "category": "orta",
+      "expectedType": "takım",
+      "hint": "Kırmızı-beyaz"
+    },
+    {
+      "id": "p010",
+      "emojis": ["🧊","🧊","🧊","🚢"],
+      "answer": "Titanik",
+      "answerSynonyms": ["titanic"],
+      "category": "orta",
+      "expectedType": "film",
+      "hint": "Buzdağı"
+    },
+    {
+      "id": "p011",
+      "emojis": ["🍎","📱"],
+      "answer": "iPhone",
+      "answerSynonyms": ["apple telefon","iphone"],
+      "category": "kolay",
+      "expectedType": "ürün",
+      "hint": "Elmalı telefon"
+    },
+    {
+      "id": "p012",
+      "emojis": ["🔍","🕵️","🧩"],
+      "answer": "Dedektif",
+      "answerSynonyms": ["soruşturmacı","araştırmacı"],
+      "category": "kolay",
+      "expectedType": "meslek",
+      "hint": "Gizem çözer"
+    },
+    {
+      "id": "p013",
+      "emojis": ["🍵","🇬🇧"],
+      "answer": "İngiliz çayı",
+      "answerSynonyms": ["english tea","çay saati"],
+      "category": "orta",
+      "expectedType": "içecek",
+      "hint": "Beş çayı"
+    },
+    {
+      "id": "p014",
+      "emojis": ["🐶","🚶","🦴"],
+      "answer": "Köpek gezdirme",
+      "answerSynonyms": ["köpek yürüyüşü","köpek gezdirmek"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Tasma lazım"
+    },
+    {
+      "id": "p015",
+      "emojis": ["🧠","💡"],
+      "answer": "Zeka parıltısı",
+      "answerSynonyms": ["dahi fikri","zeki fikir","aydınlanma"],
+      "category": "orta",
+      "expectedType": "deyim",
+      "hint": "Beyinde ışık"
+    },
+    {
+      "id": "p016",
+      "emojis": ["🏃","⏱️","💨"],
+      "answer": "Hız rekortmeni",
+      "answerSynonyms": ["çok hızlı koşucu","rekor hız"],
+      "category": "orta",
+      "expectedType": "kişi",
+      "hint": "Rüzgar gibi"
+    },
+    {
+      "id": "p017",
+      "emojis": ["🧭","🏝️","🗺️"],
+      "answer": "Kayıp ada",
+      "answerSynonyms": ["ıssız ada","kaybolan ada"],
+      "category": "orta",
+      "expectedType": "mekan",
+      "hint": "Haritada zor"
+    },
+    {
+      "id": "p018",
+      "emojis": ["🍫","🥛"],
+      "answer": "Sütlü çikolata",
+      "answerSynonyms": ["çikolata sütlü","milk chocolate"],
+      "category": "kolay",
+      "expectedType": "yiyecek",
+      "hint": "Tatlı + beyaz içecek"
+    },
+    {
+      "id": "p019",
+      "emojis": ["💼","🏢","🗂️"],
+      "answer": "Ofis çalışanı",
+      "answerSynonyms": ["beyaz yaka","masa başı"],
+      "category": "kolay",
+      "expectedType": "meslek",
+      "hint": "Çanta + klasör"
+    },
+    {
+      "id": "p020",
+      "emojis": ["🎯","📈"],
+      "answer": "Hedef büyütme",
+      "answerSynonyms": ["hedef yükseltme","hedefleri büyütmek"],
+      "category": "orta",
+      "expectedType": "konsept",
+      "hint": "Ok tam isabet + artış"
+    },
+    {
+      "id": "p021",
+      "emojis": ["🧊","🔥"],
+      "answer": "Ateş ve buz",
+      "answerSynonyms": ["ateş buz","fire and ice"],
+      "category": "orta",
+      "expectedType": "karşıt",
+      "hint": "Zıt ikili"
+    },
+    {
+      "id": "p022",
+      "emojis": ["🎮","👾","🏆"],
+      "answer": "E-spor turnuvası",
+      "answerSynonyms": ["oyun turnuvası","espor","e spor"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Oyun + kupa"
+    },
+    {
+      "id": "p023",
+      "emojis": ["🐱","📦"],
+      "answer": "Kedinin kutusu",
+      "answerSynonyms": ["kedi kutu","schrodinger şakası"],
+      "category": "zor",
+      "expectedType": "espri",
+      "hint": "Kuantum esprisi"
+    },
+    {
+      "id": "p024",
+      "emojis": ["🌧️","☂️","🧊"],
+      "answer": "Dolu yağışı",
+      "answerSynonyms": ["dolu","iri taneli yağış"],
+      "category": "kolay",
+      "expectedType": "hava",
+      "hint": "Şemsiye bile zor"
+    },
+    {
+      "id": "p025",
+      "emojis": ["🍿","🎬","🛋️"],
+      "answer": "Evde film gecesi",
+      "answerSynonyms": ["film gecesi","movie night"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Mısır + koltuk"
+    },
+    {
+      "id": "p026",
+      "emojis": ["🚴","⛰️","💦"],
+      "answer": "Dağ bisikleti",
+      "answerSynonyms": ["mtb","dağda bisiklet"],
+      "category": "orta",
+      "expectedType": "spor",
+      "hint": "Engebeli rota"
+    },
+    {
+      "id": "p027",
+      "emojis": ["🍋","😖","🥤"],
+      "answer": "Ekşi limonata",
+      "answerSynonyms": ["limonata ekşi","sour lemonade"],
+      "category": "kolay",
+      "expectedType": "içecek",
+      "hint": "Yüz buruşturan"
+    },
+    {
+      "id": "p028",
+      "emojis": ["🕌","🌙","⭐"],
+      "answer": "Ramazan gecesi",
+      "answerSynonyms": ["ramazan","teravih gecesi"],
+      "category": "orta",
+      "expectedType": "zaman",
+      "hint": "Hilal ve yıldız"
+    },
+    {
+      "id": "p029",
+      "emojis": ["🦾","🏭"],
+      "answer": "Endüstriyel robot",
+      "answerSynonyms": ["fabrika robotu","robot kol"],
+      "category": "orta",
+      "expectedType": "teknoloji",
+      "hint": "Üretim hattı"
+    },
+    {
+      "id": "p030",
+      "emojis": ["🏠","🔑","📦"],
+      "answer": "Eve taşınma",
+      "answerSynonyms": ["taşınmak","yeni eve taşınma"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Anahtar + kutular"
+    },
+    {
+      "id": "p031",
+      "emojis": ["🧪","🧫","🔬"],
+      "answer": "Laboratuvar",
+      "answerSynonyms": ["lab","deney laboratuvarı"],
+      "category": "kolay",
+      "expectedType": "yer",
+      "hint": "Deney yeri"
+    },
+    {
+      "id": "p032",
+      "emojis": ["🎁","🎂","🎈"],
+      "answer": "Doğum günü",
+      "answerSynonyms": ["doğumgünü","doğum günü partisi"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Mumlar"
+    },
+    {
+      "id": "p033",
+      "emojis": ["🧺","🧼","👕"],
+      "answer": "Çamaşır günü",
+      "answerSynonyms": ["çamaşır yıkama","çamaşır"],
+      "category": "kolay",
+      "expectedType": "günlük iş",
+      "hint": "Sepet ve deterjan"
+    },
+    {
+      "id": "p034",
+      "emojis": ["🏹","🎯"],
+      "answer": "Okçuluk",
+      "answerSynonyms": ["yay ok","hedef vurma"],
+      "category": "kolay",
+      "expectedType": "spor",
+      "hint": "Halka hedef"
+    },
+    {
+      "id": "p035",
+      "emojis": ["🛫","🧳","🌍"],
+      "answer": "Yurtdışı seyahati",
+      "answerSynonyms": ["uluslararası seyahat","yurtdışı tatil"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Pasaportluk iş"
+    },
+    {
+      "id": "p036",
+      "emojis": ["🗓️","✅","🔥"],
+      "answer": "Günlük hedef",
+      "answerSynonyms": ["günlük görev","daily goal","streak"],
+      "category": "kolay",
+      "expectedType": "konsept",
+      "hint": "Takvim + onay"
+    },
+    {
+      "id": "p037",
+      "emojis": ["👩‍🍳","🍳"],
+      "answer": "Aşçı",
+      "answerSynonyms": ["şef","mutfak şefi","chef"],
+      "category": "kolay",
+      "expectedType": "meslek",
+      "hint": "Şapkalı usta"
+    },
+    {
+      "id": "p038",
+      "emojis": ["🧊","⛏️","🪙"],
+      "answer": "Kripto madenciliği",
+      "answerSynonyms": ["crypto mining","bitcoin madenciliği"],
+      "category": "zor",
+      "expectedType": "teknoloji",
+      "hint": "Kazma + coin"
+    },
+    {
+      "id": "p039",
+      "emojis": ["🧭","🧳","🛶"],
+      "answer": "Keşif yolculuğu",
+      "answerSynonyms": ["keşif gezisi","araştırma seferi"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Yön bul + valiz"
+    },
+    {
+      "id": "p040",
+      "emojis": ["🎤","🎶","🌟"],
+      "answer": "Şarkı yarışması",
+      "answerSynonyms": ["şarkı yarışması tv","ses yarışması"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Sahne ışığı"
+    },
+    {
+      "id": "p041",
+      "emojis": ["🐟","🍚","🥢"],
+      "answer": "Sushi",
+      "answerSynonyms": ["suşi","sushi roll"],
+      "category": "kolay",
+      "expectedType": "yemek",
+      "hint": "Pirinç + balık"
+    },
+    {
+      "id": "p042",
+      "emojis": ["🥊","🥇"],
+      "answer": "Boks şampiyonu",
+      "answerSynonyms": ["boks şampiyonu sporcu","şampiyon boksör"],
+      "category": "kolay",
+      "expectedType": "kişi",
+      "hint": "Altın madalya"
+    },
+    {
+      "id": "p043",
+      "emojis": ["🧵","🪡","👗"],
+      "answer": "Terzi",
+      "answerSynonyms": ["dikiş ustası","modist"],
+      "category": "kolay",
+      "expectedType": "meslek",
+      "hint": "İğne iplik"
+    },
+    {
+      "id": "p044",
+      "emojis": ["🚒","🔥","🧯"],
+      "answer": "İtfaiyeci",
+      "answerSynonyms": ["yangın söndürme","itfaiye eri"],
+      "category": "kolay",
+      "expectedType": "meslek",
+      "hint": "Kırmızı araç"
+    },
+    {
+      "id": "p045",
+      "emojis": ["🧙‍♂️","📜","🪄"],
+      "answer": "Büyücülük okulu",
+      "answerSynonyms": ["sihir okulu","büyücüler okulu"],
+      "category": "orta",
+      "expectedType": "kurgu",
+      "hint": "Asa ve parşömen"
+    },
+    {
+      "id": "p046",
+      "emojis": ["🐉","🏰"],
+      "answer": "Ejderha kuşatması",
+      "answerSynonyms": ["ejderha saldırısı","kaleyi ejderha bastı"],
+      "category": "orta",
+      "expectedType": "kurgu",
+      "hint": "Ortaçağ fantazi"
+    },
+    {
+      "id": "p047",
+      "emojis": ["🧟","🌆"],
+      "answer": "Zombi kıyameti",
+      "answerSynonyms": ["zombi istilası","apokalips"],
+      "category": "orta",
+      "expectedType": "kurgu",
+      "hint": "Şehirde yaşayan ölüler"
+    },
+    {
+      "id": "p048",
+      "emojis": ["🪐","🚀","👨‍🚀"],
+      "answer": "Uzay görevi",
+      "answerSynonyms": ["uzay misyonu","astronot görevi"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Roket kalkışı"
+    },
+    {
+      "id": "p049",
+      "emojis": ["🧊","🍵"],
+      "answer": "Soğuk çay",
+      "answerSynonyms": ["ice tea","buzlu çay"],
+      "category": "kolay",
+      "expectedType": "içecek",
+      "hint": "Buz + bardak"
+    },
+    {
+      "id": "p050",
+      "emojis": ["🎻","🎼","🏛️"],
+      "answer": "Klasik müzik konseri",
+      "answerSynonyms": ["senfoni konseri","orkestra konseri"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Salon performansı"
+    },
+    {
+      "id": "p051",
+      "emojis": ["🔒","🧰","🕵️"],
+      "answer": "Kilitli oda oyunu",
+      "answerSynonyms": ["escape room","kaçış oyunu"],
+      "category": "orta",
+      "expectedType": "oyun",
+      "hint": "Bulmaca çözüp çık"
+    },
+    {
+      "id": "p052",
+      "emojis": ["🧊","☕"],
+      "answer": "Buzlu kahve",
+      "answerSynonyms": ["ice coffee","soğuk kahve"],
+      "category": "kolay",
+      "expectedType": "içecek",
+      "hint": "Küp küp serinlik"
+    },
+    {
+      "id": "p053",
+      "emojis": ["🍳","🥓","☕"],
+      "answer": "Kahvaltı",
+      "answerSynonyms": ["sabah kahvaltısı","breakfast"],
+      "category": "kolay",
+      "expectedType": "öğün",
+      "hint": "Günün ilk öğünü"
+    },
+    {
+      "id": "p054",
+      "emojis": ["🍝","🍅","🧀"],
+      "answer": "Makarna sosu",
+      "answerSynonyms": ["domatesli makarna","soslu makarna"],
+      "category": "kolay",
+      "expectedType": "yemek",
+      "hint": "İtalyan işi"
+    },
+    {
+      "id": "p055",
+      "emojis": ["🥗","🌿","🥒"],
+      "answer": "Yeşil salata",
+      "answerSynonyms": ["sebze salatası","salata"],
+      "category": "kolay",
+      "expectedType": "yemek",
+      "hint": "Sağlıklı karışım"
+    },
+    {
+      "id": "p056",
+      "emojis": ["🧀","🍕","🌶️"],
+      "answer": "Acılı pizza",
+      "answerSynonyms": ["baharatlı pizza","acı pizza"],
+      "category": "kolay",
+      "expectedType": "yemek",
+      "hint": "Dilimde yanar"
+    },
+    {
+      "id": "p057",
+      "emojis": ["🍇","🍷","🏺"],
+      "answer": "Şarap yapımı",
+      "answerSynonyms": ["şarap üretimi","üzümden şarap"],
+      "category": "orta",
+      "expectedType": "süreç",
+      "hint": "Fıçı ve fermantasyon"
+    },
+    {
+      "id": "p058",
+      "emojis": ["🏟️","🎤","🎆"],
+      "answer": "Açılış töreni",
+      "answerSynonyms": ["seremoni","açılış seremonisi"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Stadyum şov"
+    },
+    {
+      "id": "p059",
+      "emojis": ["🏛️","⚖️","📜"],
+      "answer": "Adalet sistemi",
+      "answerSynonyms": ["yargı sistemi","hukuk düzeni"],
+      "category": "zor",
+      "expectedType": "konsept",
+      "hint": "Terazi simgesi"
+    },
+    {
+      "id": "p060",
+      "emojis": ["🧩","🧠","⏳"],
+      "answer": "Zamanlı bulmaca",
+      "answerSynonyms": ["süreli bulmaca","zamana karşı bulmaca"],
+      "category": "orta",
+      "expectedType": "oyun",
+      "hint": "Kum saati"
+    },
+    {
+      "id": "p061",
+      "emojis": ["🎿","🏔️","❄️"],
+      "answer": "Kayak tatili",
+      "answerSynonyms": ["kış tatili","kayak"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Beyaz pist"
+    },
+    {
+      "id": "p062",
+      "emojis": ["🏖️","📵"],
+      "answer": "Dijital detoks",
+      "answerSynonyms": ["telefon detoksu","sosyal medya arası"],
+      "category": "orta",
+      "expectedType": "konsept",
+      "hint": "Plaj + yasak işareti"
+    },
+    {
+      "id": "p063",
+      "emojis": ["🧭","🧗","⛰️"],
+      "answer": "Dağ tırmanışı",
+      "answerSynonyms": ["tırmanış","alpin tırmanış"],
+      "category": "orta",
+      "expectedType": "spor",
+      "hint": "Zirve hedefi"
+    },
+    {
+      "id": "p064",
+      "emojis": ["🛠️","🏚️","🏡"],
+      "answer": "Ev tadilatı",
+      "answerSynonyms": ["yenileme","renovasyon"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Eski → yeni"
+    },
+    {
+      "id": "p065",
+      "emojis": ["🎲","🃏","🏆"],
+      "answer": "Masa oyunu turnuvası",
+      "answerSynonyms": ["board game turnuvası","masa oyunları yarışı"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Zar ve kartlar"
+    },
+    {
+      "id": "p066",
+      "emojis": ["🧑‍💻","🐞","🔧"],
+      "answer": "Hata ayıklama",
+      "answerSynonyms": ["debug","debugging"],
+      "category": "kolay",
+      "expectedType": "teknik",
+      "hint": "Kod + böcek"
+    },
+    {
+      "id": "p067",
+      "emojis": ["📷","🌄","✨"],
+      "answer": "Gün doğumu fotoğrafı",
+      "answerSynonyms": ["gün doğumu çekimi","şafak fotoğrafı"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Altın saat"
+    },
+    {
+      "id": "p068",
+      "emojis": ["🧊","🚰","💧"],
+      "answer": "Buzlu su",
+      "answerSynonyms": ["soğuk su","buzlu bardak su"],
+      "category": "kolay",
+      "expectedType": "içecek",
+      "hint": "Serinletir"
+    },
+    {
+      "id": "p069",
+      "emojis": ["🪴","🌱","☀️"],
+      "answer": "Bitki bakımı",
+      "answerSynonyms": ["bitki yetiştirme","sulama ve güneş"],
+      "category": "kolay",
+      "expectedType": "günlük iş",
+      "hint": "Yeşil dostlar"
+    },
+    {
+      "id": "p070",
+      "emojis": ["📚","📝","⏰"],
+      "answer": "Sınava hazırlık",
+      "answerSynonyms": ["ders çalışma","sınav çalışması"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Zaman kısıtlı"
+    },
+    {
+      "id": "p071",
+      "emojis": ["🧠","🔒","🔑"],
+      "answer": "Parola hafızası",
+      "answerSynonyms": ["şifre hatırlama","password memory"],
+      "category": "orta",
+      "expectedType": "konsept",
+      "hint": "Beyinde anahtar"
+    },
+    {
+      "id": "p072",
+      "emojis": ["🧊","❄️","🧥"],
+      "answer": "Kış soğuğu",
+      "answerSynonyms": ["soğuk hava","ayaz"],
+      "category": "kolay",
+      "expectedType": "hava",
+      "hint": "Mont şart"
+    },
+    {
+      "id": "p073",
+      "emojis": ["🧁","🍓","🎀"],
+      "answer": "Süslü cupcake",
+      "answerSynonyms": ["cupcake süsleme","pasta cupcakes"],
+      "category": "kolay",
+      "expectedType": "yiyecek",
+      "hint": "Pembe detay"
+    },
+    {
+      "id": "p074",
+      "emojis": ["📦","📮","✉️"],
+      "answer": "Kargo gönderimi",
+      "answerSynonyms": ["paket yollama","kargo yollama"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Kutuyu posta"
+    },
+    {
+      "id": "p075",
+      "emojis": ["🧴","☀️","🏖️"],
+      "answer": "Güneş kremi",
+      "answerSynonyms": ["güneş koruyucu","spf krem"],
+      "category": "kolay",
+      "expectedType": "ürün",
+      "hint": "Plaj çantası şartı"
+    },
+    {
+      "id": "p076",
+      "emojis": ["🛏️","😴","🌙"],
+      "answer": "Gece uykusu",
+      "answerSynonyms": ["uyku zamanı","uyumak"],
+      "category": "kolay",
+      "expectedType": "zaman",
+      "hint": "Ay ve yıldız"
+    },
+    {
+      "id": "p077",
+      "emojis": ["🧃","🍎","🥤"],
+      "answer": "Elma suyu",
+      "answerSynonyms": ["elma meyve suyu","apple juice"],
+      "category": "kolay",
+      "expectedType": "içecek",
+      "hint": "Karton kutu ipucu"
+    },
+    {
+      "id": "p078",
+      "emojis": ["🧯","🚨","🏢"],
+      "answer": "Yangın tatbikatı",
+      "answerSynonyms": ["yangın alarmı provası","acil durum tatbikatı"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Bina boşaltma"
+    },
+    {
+      "id": "p079",
+      "emojis": ["🧳","🏨","🗺️"],
+      "answer": "Şehir gezisi",
+      "answerSynonyms": ["şehir turu","city break"],
+      "category": "kolay",
+      "expectedType": "etkinlik",
+      "hint": "Kısa kaçamak"
+    },
+    {
+      "id": "p080",
+      "emojis": ["🎥","👻","🌙"],
+      "answer": "Korku filmi gecesi",
+      "answerSynonyms": ["korku filmi maratonu","gece korku filmi"],
+      "category": "orta",
+      "expectedType": "etkinlik",
+      "hint": "Gece + hayalet"
+    }
+  ],
+  "dailyIds": [
+    "p003","p001","p002","p010","p012","p020","p021","p024","p025","p026",
+    "p030","p031","p032","p035","p036","p038","p040","p041","p042","p045",
+    "p048","p050","p052","p053","p054","p056","p058","p060","p061","p063"
+  ]
+}
